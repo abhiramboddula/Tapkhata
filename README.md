@@ -1,5 +1,10 @@
 About this app
 
+<img width="150" height="150" alt="tapkhata-playstore-3" src="https://github.com/user-attachments/assets/de41748b-4004-48cd-ad6c-875b5ea50cf8" />
+<img width="150" height="150" alt="tapkhata-playstore-2" src="https://github.com/user-attachments/assets/da91314b-be46-48e2-ae7a-ceb432d5e2c4" />
+<img width="150" height="150" alt="tapkhata-playstore-1" src="https://github.com/user-attachments/assets/4ba23610-2926-40d3-8cab-e9224a939799" />
+
+
 Log expenses, track spending, and budget. No account, expenses stay on-device.
 
 Finally know where your money goes, without handing over your bank login, your email, or your spending history.
